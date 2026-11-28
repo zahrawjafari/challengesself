@@ -1,5 +1,13 @@
 .body{
     background-color: #000000;
+    font-family: sans-serif;
+    display: grid;
+    grid-template-columns: 262px 262px 262px 262px ;
+        grid-template-rows: 163px 163px;
+        column-gap: 20px;
+row-gap: 20px;
+
+
 }
 .card1{
     background-color: #5847EB;
@@ -7,4 +15,20 @@
     height: 273.3px;
     width: 262px;
     border-radius: 15px;
+}
+.cart12{
+    width: 262px;
+    height: 114px;
+    background-color: #1c1f4a;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    width: 60px;
+    height: 26px;
+}
+.img{
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+    border: white;
 }
