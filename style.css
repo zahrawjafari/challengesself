@@ -84,3 +84,26 @@
     font-size: 10px;
     color: #6f76c8;
 }
+.work {
+    background-color: #FF8C66;
+}
+
+.play {
+    background-color: #56c2e6;
+}
+
+.study {
+    background-color: #ff5c7c;
+}
+
+.exercise {
+    background-color: #4acf81;
+}
+
+.social {
+    background-color: #7536d3;
+}
+
+.self-care {
+    background-color: #F1c65b;
+}
