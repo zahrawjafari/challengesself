@@ -55,3 +55,15 @@
     display: block;
     margin-bottom: 40px;
 }
+.cards{
+    width: 580px;
+    height: 350px;
+    display: flex;
+}
+.card2 {
+    background-color: #1c1f4a;
+    color: white;
+    width: 180px;
+    height: 135px;
+  border-radius: 15px;
+}
