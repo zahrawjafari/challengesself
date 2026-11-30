@@ -55,15 +55,20 @@
     display: block;
     margin-bottom: 40px;
 }
-.cards{
-    width: 580px;
-    height: 350px;
-    display: flex;
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 30px;
+    width: 818px;
+    height: 415px;
 }
 .card2 {
     background-color: #1c1f4a;
     color: white;
-    width: 180px;
-    height: 135px;
-  border-radius: 15px;
+    width: 100%;
+    min-height: 193px;
+    border-radius: 15px;
+    padding: 25px;
+    box-sizing: border-box;
 }
